@@ -24,10 +24,11 @@ Outside of tech, I'm into swimming and calisthenics.
     <td width="50%" valign="top">
       <h3>AI Skills</h3>
       <b>Programming:</b> Python<br/>
-      <b>AI API &amp; Deployment:</b> FastAPI<br/>
-      <b>Numerical Computing:</b> NumPy, Pandas<br/><br/>
+      <b>API &amp; Deployment:</b> FastAPI<br/>
+      <b>Data Processing:</b> NumPy, Pandas<br/>
+      <b>Machine Learning:</b> Scikit-learn<br/><br/>
       <b>Currently Learning:</b><br/>
-        Machine Learning (Scikit-learn) | Deep Learning (PyTorch) | Hugging Face Transformers | LLM Engineering | RAG (LangChain, Qdrant) | Model Fine-tuning (PEFT, TRL) | LLM Inference (vLLM, bitsandbytes) | Experiment Tracking (Weights & Biases)
+      Deep Learning (PyTorch) | Hugging Face Transformers | LLM Engineering | RAG (LangChain, Qdrant) | Model Fine-tuning (PEFT, TRL) | LLM Inference (vLLM, bitsandbytes) | Experiment Tracking (Weights &amp; Biases)
     </td>
   </tr>
 </table>
