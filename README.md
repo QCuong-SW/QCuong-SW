@@ -26,12 +26,13 @@ Outside of tech, I'm into swimming and calisthenics.
       <b>Programming:</b> Python<br/>
       <b>API &amp; Deployment:</b> FastAPI<br/>
       <b>Data Processing:</b> NumPy, Pandas<br/>
-      <b>Machine Learning:</b> Scikit-learn<br/><br/>
+      <b>ML &amp; DL:</b> Scikit-learn, PyTorch<br/><br/>
       <b>Currently Learning:</b><br/>
-      Deep Learning (PyTorch) | Hugging Face Transformers | LLM Engineering | RAG (LangChain, Qdrant) | Model Fine-tuning (PEFT, TRL) | LLM Inference (vLLM, bitsandbytes) | Experiment Tracking (Weights &amp; Biases)
+      Hugging Face Transformers | LLM Engineering | RAG (LangChain, Qdrant) | Model Fine-tuning (PEFT, TRL) | LLM Inference (vLLM, bitsandbytes) | Experiment Tracking (Weights           &amp; Biases)
     </td>
   </tr>
 </table>
+
 
 
 
