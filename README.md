@@ -33,6 +33,18 @@ Outside of tech, I'm into swimming and calisthenics.
   </tr>
 </table>
 
+### Featured Projects
+
+- **[NexaChat](https://github.com/QCuong-SW/nexachat)** — AI chatbot with RAG & Gemini API.
+- **[LifeLink_AI](https://github.com/QCuong-SW/google-ai-raiser-2026-hearthcare)** — AI-powered medical triage & hospital navigation.
+- **[AvaHui](https://github.com/QCuong-SW/avahui-unihack-2026)** — On-chain ROSCA platform with collateral protection, sealed-bid auctions & yield vaults on Avalanche.
+- **[PyTorch Image Classification Lab](https://github.com/QCuong-SW/nexachat)** — PyTorch-based Deep Learning lab covering Tensor, Autograd, and image classification with FashionMNIST & CIFAR-10.
+- **[FinGuard_AI Momo Hackathon](https://github.com/QCuong-SW/nexachat)** — AI-powered fintech security platform combining RAG, OCR, fraud detection, anomaly detection, and explainable AI with NestJS and PostgreSQL.
+- **[GreenMiles Grab The Future Hackathon](https://github.com/dngan0365/-GrabTheFuture-GreenRMilesESG)** — Sustainable mobility platform promoting low-carbon commuting through EV adoption, carbon footprint tracking, green incentives, and ESG impact analytics.
+- **[Understood ADC Hackathon RMIT](https://github.com/QCuong-SW/understood-adc-hackathon-rmit-2026)** — AI-powered accessibility platform empowering deaf and hard-of-hearing professionals through inclusive workplace communication, real-time transcription, and intelligent collaboration.
+
+
+
 
 
 
